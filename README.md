@@ -1,5 +1,8 @@
 # whisperkittools
 
+> [!NOTE]
+> **Git LFS model weights removed (2026-12-24):** Large Kyutai `.safetensors` weights (`5.886 GiB`) were removed from Git LFS to stay within GitHub Free limits. Re-download them from Hugging Face (`kyutai/stt-1b-en_fr`, `kyutai/stt-1b-en_fr-candle`, `kyutai/stt-1b-en_fr-mlx`). Pointer manifest and pre-strip Git bundle are archived on Google Drive at **Archives/github-archives/stt-benchmarks** (`1BsfxbOU5BPZR4TURii7jS222zl_SwK57`, https://drive.google.com/drive/folders/1BsfxbOU5BPZR4TURii7jS222zl_SwK57).
+
 ![Unit and Functional Tests](https://github.com/argmaxinc/whisperkittools/actions/workflows/public-ci.yml/badge.svg)
 
 Python tools for [WhisperKit](https://github.com/argmaxinc/whisperkit) and [WhisperKitAndroid](https://github.com/argmaxinc/WhisperKitAndroid)
